@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysia Design System — Applications Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Brand */
+            --indigo: #002244;
+            --sky: #28B4FF;
+            --white: #FFFFFF;
+            /* Applications */
+            --app-primary: #0d6efd;
+            --app-secondary: #6cb5ff;
+            --app-text: #002244;
+            --app-text-secondary: #666666;
+            --app-bg: #ffffff;
+            --app-bg-card: #fafafa;
+            --app-bg-alt: #e6e6e6;
+            /* Accents */
+            --mint: #33D7C8;
+            --lavender: #9423FC;
+            --coral: #FF547C;
+            /* Fonts */
+            --font-heading: 'Aleo', serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--app-bg);
+            color: var(--app-text);
+            line-height: 1.5;
+        }
+
+        /* Header */
+        .header {
+            background: var(--app-bg-card);
+            border-bottom: 1px solid var(--app-bg-alt);
+            padding: 24px 32px;
+        }
+
+        .header h1 {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            color: var(--indigo);
+        }
+
+        .header p {
+            color: var(--app-text-secondary);
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        /* Main */
+        .main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 32px;
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            color: var(--indigo);
+            margin-bottom: 24px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--app-bg-alt);
+        }
+
+        /* Color Swatches */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 16px;
+        }
+
+        .swatch {
+            border-radius: 6px;
+            padding: 20px;
+            min-height: 100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+
+        .swatch-name {
+            font-weight: 600;
+            font-size: 13px;
+            margin-bottom: 2px;
+        }
+
+        .swatch-hex {
+            font-family: monospace;
+            font-size: 11px;
+            opacity: 0.8;
+        }
+
+        .swatch-token {
+            font-size: 10px;
+            opacity: 0.6;
+            margin-top: 2px;
+        }
+
+        /* Typography Samples */
+        .type-sample {
+            margin-bottom: 24px;
+            padding: 20px;
+            background: var(--app-bg-card);
+            border-radius: 6px;
+        }
+
+        .display {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--indigo);
+            line-height: 1.1;
+        }
+
+        .heading-1 {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--indigo);
+        }
+
+        .heading-2 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .body-text {
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--app-text);
+        }
+
+        .label {
+            font-size: 11px;
+            color: var(--app-text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        /* Components */
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .component-card {
+            background: var(--app-bg-card);
+            border-radius: 6px;
+            padding: 24px;
+        }
+
+        .component-card h3 {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            color: var(--indigo);
+            margin-bottom: 16px;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--app-primary);
+            color: var(--white);
+            border: none;
+            border-radius: 6px;
+            padding: 10px 20px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--indigo);
+            border: 1px solid var(--app-bg-alt);
+            border-radius: 6px;
+            padding: 10px 20px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        /* Badges */
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .badge-success { background: var(--mint); color: #004d47; }
+        .badge-info { background: var(--lavender); color: white; }
+        .badge-alert { background: var(--coral); color: white; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Elysia Design System</h1>
+        <p>Applications Context — Auto-extracted from elysia.informa.com</p>
+    </header>
+
+    <main class="main">
+        <!-- Colors Section -->
+        <section class="section">
+            <h2 class="section-title">Primary Colors</h2>
+            <div class="color-grid">
+                <div class="swatch" style="background: #002244; color: white;">
+                    <div class="swatch-name">Indigo</div>
+                    <div class="swatch-hex">#002244</div>
+                    <div class="swatch-token">{colors.indigo}</div>
+                </div>
+                <div class="swatch" style="background: #0d6efd; color: white;">
+                    <div class="swatch-name">App Primary</div>
+                    <div class="swatch-hex">#0d6efd</div>
+                    <div class="swatch-token">{colors.app-primary}</div>
+                </div>
+                <div class="swatch" style="background: #6cb5ff; color: #002244;">
+                    <div class="swatch-name">App Secondary</div>
+                    <div class="swatch-hex">#6cb5ff</div>
+                    <div class="swatch-token">{colors.app-secondary}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surface Colors -->
+        <section class="section">
+            <h2 class="section-title">Surface Colors</h2>
+            <div class="color-grid">
+                <div class="swatch" style="background: #ffffff; color: #333; border: 1px solid #e6e6e6;">
+                    <div class="swatch-name">App Background</div>
+                    <div class="swatch-hex">#ffffff</div>
+                    <div class="swatch-token">{colors.app-bg}</div>
+                </div>
+                <div class="swatch" style="background: #fafafa; color: #333;">
+                    <div class="swatch-name">Card Background</div>
+                    <div class="swatch-hex">#fafafa</div>
+                    <div class="swatch-token">{colors.app-bg-card}</div>
+                </div>
+                <div class="swatch" style="background: #e6e6e6; color: #333;">
+                    <div class="swatch-name">Alt Background</div>
+                    <div class="swatch-hex">#e6e6e6</div>
+                    <div class="swatch-token">{colors.app-bg-alt}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accent Colors -->
+        <section class="section">
+            <h2 class="section-title">Accent Colors</h2>
+            <div class="color-grid">
+                <div class="swatch" style="background: #33D7C8; color: #004d47;">
+                    <div class="swatch-name">Mint</div>
+                    <div class="swatch-hex">#33D7C8</div>
+                    <div class="swatch-token">{colors.mint}</div>
+                </div>
+                <div class="swatch" style="background: #9423FC; color: white;">
+                    <div class="swatch-name">Lavender</div>
+                    <div class="swatch-hex">#9423FC</div>
+                    <div class="swatch-token">{colors.lavender}</div>
+                </div>
+                <div class="swatch" style="background: #FF547C; color: white;">
+                    <div class="swatch-name">Coral</div>
+                    <div class="swatch-hex">#FF547C</div>
+                    <div class="swatch-token">{colors.coral}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section class="section">
+            <h2 class="section-title">Typography</h2>
+            <div class="type-sample">
+                <div class="label">Display — 36px / Aleo / 700</div>
+                <div class="display">Explore AI Apps</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Heading 1 — 28px / Aleo / 700</div>
+                <div class="heading-1">App Directory</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Heading 2 — 20px / Aleo / 700</div>
+                <div class="heading-2">Productivity Tools</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Body — 14px / Open Sans / 400</div>
+                <div class="body-text">
+                    Find AI Apps that can save you time, support your thinking and help with everyday tasks.
+                </div>
+            </div>
+        </section>
+
+        <!-- Components Section -->
+        <section class="section">
+            <h2 class="section-title">Components</h2>
+            <div class="component-grid">
+                <div class="component-card">
+                    <h3>Buttons</h3>
+                    <div class="button-group">
+                        <button class="btn-primary">Primary</button>
+                        <button class="btn-ghost">Ghost</button>
+                    </div>
+                    <p style="margin-top: 16px; font-size: 12px; color: #666;">
+                        Uses 6px radius for efficiency aesthetic.
+                    </p>
+                </div>
+                <div class="component-card">
+                    <h3>Badges</h3>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <span class="badge badge-success">Success</span>
+                        <span class="badge badge-info">Info</span>
+                        <span class="badge badge-alert">Alert</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer style="margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--app-bg-alt); color: var(--app-text-secondary); font-size: 12px;">
+            <p>Informa Awesome Design — Applications Context</p>
+            <p>Extracted from elysia.informa.com | Following Stitch + OKF format</p>
+        </footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><Context> Design System Preview</title>
+    <!-- Load fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=<FontFamily>&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Brand colors */
+            --primary: #000000;
+            --secondary: #000000;
+            --text: #000000;
+            --bg: #ffffff;
+
+            /* Fonts */
+            --font-heading: 'Font Family', serif;
+            --font-body: 'Font Family', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        /* Document your colors, typography, and components here */
+        .color-swatch {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            margin: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><Context> Design System</h1>
+    </header>
+
+    <main>
+        <!-- Color swatches -->
+        <section>
+            <h2>Colors</h2>
+            <!-- Add swatches -->
+        </section>
+
+        <!-- Typography samples -->
+        <section>
+            <h2>Typography</h2>
+            <!-- Add type samples -->
+        </section>
+
+        <!-- Components -->
+        <section>
+            <h2>Components</h2>
+            <!-- Add components -->
+        </section>
+    </main>
+</body>
+</html>

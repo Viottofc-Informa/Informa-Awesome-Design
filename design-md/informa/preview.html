@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informa Design System — Corporate Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Brand Colors */
+            --indigo: #002244;
+            --ultramarine: #003CB2;
+            --sky: #28B4FF;
+            --arctic: #AAE6FF;
+            --white: #FFFFFF;
+            /* Corporate Semantic */
+            --corporate-primary: #11a7d9;
+            --corporate-text: #333333;
+            --corporate-text-secondary: #51626f;
+            --corporate-bg-card: #f2f5f7;
+            --corporate-border: #e0e8eb;
+            /* Fonts */
+            --font-heading: 'Aleo', serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--white);
+            color: var(--corporate-text);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        .header {
+            background: var(--white);
+            border-bottom: 1px solid var(--corporate-border);
+            padding: 24px 48px;
+        }
+
+        .header h1 {
+            font-family: var(--font-heading);
+            font-size: 38px;
+            color: var(--indigo);
+        }
+
+        .header p {
+            color: var(--corporate-text-secondary);
+            margin-top: 8px;
+        }
+
+        /* Main */
+        .main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 48px;
+        }
+
+        .section {
+            margin-bottom: 64px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            color: var(--indigo);
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--corporate-border);
+        }
+
+        /* Color Swatches */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .swatch {
+            border-radius: 16px;
+            padding: 24px;
+            min-height: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .swatch-name {
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .swatch-hex {
+            font-family: monospace;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .swatch-token {
+            font-size: 11px;
+            opacity: 0.6;
+            margin-top: 4px;
+        }
+
+        /* Typography Samples */
+        .type-sample {
+            margin-bottom: 32px;
+            padding: 24px;
+            background: var(--corporate-bg-card);
+            border-radius: 16px;
+        }
+
+        .display-hero {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--indigo);
+            line-height: 1.1;
+        }
+
+        .heading-1 {
+            font-family: var(--font-heading);
+            font-size: 38px;
+            font-weight: 700;
+            color: var(--indigo);
+        }
+
+        .heading-2 {
+            font-family: var(--font-heading);
+            font-size: 34px;
+            font-weight: 700;
+        }
+
+        .body-text {
+            font-size: 18px;
+            line-height: 1.5;
+            color: var(--corporate-text);
+        }
+
+        .label {
+            font-size: 12px;
+            color: var(--corporate-text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        /* Components */
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .component-card {
+            background: var(--corporate-bg-card);
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .component-card h3 {
+            font-family: var(--font-heading);
+            color: var(--indigo);
+            margin-bottom: 16px;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--corporate-primary);
+            color: var(--white);
+            border: none;
+            border-radius: 40px;
+            padding: 12px 24px;
+            font-family: var(--font-body);
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--indigo);
+            border: 1px solid var(--corporate-border);
+            border-radius: 6px;
+            padding: 12px 24px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Informa Design System</h1>
+        <p>Corporate Context — Auto-extracted from informa.com</p>
+    </header>
+
+    <main class="main">
+        <!-- Colors Section -->
+        <section class="section">
+            <h2 class="section-title">Primary Colors</h2>
+            <div class="color-grid">
+                <div class="swatch" style="background: #002244; color: white;">
+                    <div class="swatch-name">Indigo</div>
+                    <div class="swatch-hex">#002244</div>
+                    <div class="swatch-token">{colors.indigo}</div>
+                </div>
+                <div class="swatch" style="background: #003CB2; color: white;">
+                    <div class="swatch-name">Ultramarine</div>
+                    <div class="swatch-hex">#003CB2</div>
+                    <div class="swatch-token">{colors.ultramarine}</div>
+                </div>
+                <div class="swatch" style="background: #28B4FF; color: #002244;">
+                    <div class="swatch-name">Sky</div>
+                    <div class="swatch-hex">#28B4FF</div>
+                    <div class="swatch-token">{colors.sky}</div>
+                </div>
+                <div class="swatch" style="background: #11a7d9; color: white;">
+                    <div class="swatch-name">Corporate Primary</div>
+                    <div class="swatch-hex">#11a7d9</div>
+                    <div class="swatch-token">{colors.corporate-primary}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surface Colors -->
+        <section class="section">
+            <h2 class="section-title">Surface Colors</h2>
+            <div class="color-grid">
+                <div class="swatch" style="background: #FFFFFF; color: #333; border: 1px solid #e0e8eb;">
+                    <div class="swatch-name">White</div>
+                    <div class="swatch-hex">#FFFFFF</div>
+                    <div class="swatch-token">{colors.white}</div>
+                </div>
+                <div class="swatch" style="background: #f2f5f7; color: #333;">
+                    <div class="swatch-name">Card Background</div>
+                    <div class="swatch-hex">#f2f5f7</div>
+                    <div class="swatch-token">{colors.corporate-bg-card}</div>
+                </div>
+                <div class="swatch" style="background: #333333; color: white;">
+                    <div class="swatch-name">Text Primary</div>
+                    <div class="swatch-hex">#333333</div>
+                    <div class="swatch-token">{colors.corporate-text}</div>
+                </div>
+                <div class="swatch" style="background: #51626f; color: white;">
+                    <div class="swatch-name">Text Secondary</div>
+                    <div class="swatch-hex">#51626f</div>
+                    <div class="swatch-token">{colors.corporate-text-secondary}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section class="section">
+            <h2 class="section-title">Typography</h2>
+            <div class="type-sample">
+                <div class="label">Display Hero — 42px / Aleo / 700</div>
+                <div class="display-hero">Championing the specialist</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Heading 1 — 38px / Aleo / 700</div>
+                <div class="heading-1">Informa's events connect specialists</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Heading 2 — 34px / Aleo / 700</div>
+                <div class="heading-2">Section Heading Example</div>
+            </div>
+            <div class="type-sample">
+                <div class="label">Body — 18px / Open Sans / 400</div>
+                <div class="body-text">
+                    Informa's events, digital products and academic research services connect specialists
+                    with knowledge. We champion the specialist, enabling communities to make better decisions.
+                </div>
+            </div>
+        </section>
+
+        <!-- Components Section -->
+        <section class="section">
+            <h2 class="section-title">Components</h2>
+            <div class="component-grid">
+                <div class="component-card">
+                    <h3>Buttons</h3>
+                    <div class="button-group">
+                        <button class="btn-primary">Primary CTA</button>
+                        <button class="btn-ghost">Ghost Button</button>
+                    </div>
+                    <p style="margin-top: 16px; font-size: 14px; color: #51626f;">
+                        Primary uses 40px radius (super-rounded) for friendly feel.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <footer style="margin-top: 128px; padding-top: 32px; border-top: 1px solid var(--corporate-border); color: var(--corporate-text-secondary); font-size: 14px;">
+            <p>Informa Awesome Design — Corporate Context</p>
+            <p>Extracted from informa.com | Following Stitch + OKF format</p>
+        </footer>
+    </main>
+</body>
+</html>

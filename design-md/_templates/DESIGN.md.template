@@ -1,0 +1,116 @@
+---
+version: 1.0.0
+name: <context>-design-system
+description: >
+  Brief description of this design system context.
+colors:
+  # Define all color tokens here
+  primary: '#000000'
+  secondary: '#000000'
+
+typography:
+  # Define typography hierarchy
+  h1:
+    fontFamily: "'Font Family', fallback"
+    fontSize: '32px'
+    fontWeight: 700
+    lineHeight: 1.2
+
+spacing:
+  # Define spacing scale
+  xs: '4px'
+  sm: '8px'
+  md: '16px'
+
+rounded:
+  # Define radius scale
+  sm: '4px'
+  md: '8px'
+  full: '9999px'
+
+shadows:
+  # Define shadow levels
+  low: '0 2px 4px rgba(0,0,0,0.1)'
+
+components:
+  - button-primary
+  - card-default
+
+breakpoints:
+  mobile: '< 640px'
+  desktop: '> 1024px'
+---
+
+# Design System — <Context>
+
+> Auto-extracted from <source> on <date>
+
+## Overview
+
+**Design Philosophy:** Describe the visual approach.
+
+**Key Characteristics:**
+- Bullet list of defining features
+
+---
+
+## Colors
+
+### Primary
+
+| Token | Hex | Usage |
+|-------|-----|-------|
+| **{colors.primary}** | `#000000` | Description |
+
+---
+
+## Typography
+
+### Font Families
+
+- **Headlines:** Font Name
+- **Body:** Font Name
+
+### Hierarchy
+
+| Token | Size | Weight | Usage |
+|-------|------|--------|-------|
+| **{typography.h1}** | 32px | 700 | Page titles |
+
+---
+
+## Layout
+
+### Spacing
+
+| Token | Value | Usage |
+|-------|-------|-------|
+| **{spacing.md}** | 16px | Base unit |
+
+---
+
+## Components
+
+### Button Primary
+- **backgroundColor:** {colors.primary}
+- **textColor:** #ffffff
+- **padding:** {spacing.md}
+
+---
+
+## Do and Don't
+
+### Do ✅
+- Guideline 1
+- Guideline 2
+
+### Don't ❌
+- Anti-pattern 1
+- Anti-pattern 2
+
+---
+
+## References
+
+- Source: <url>
+- Guidelines: <document>
